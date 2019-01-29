@@ -1,5 +1,3 @@
-# Versioning
-
 To use aws-api in your application, you depend on
 `com.cognitect.aws/api`, `com.cognitect.aws/endpoints` and
 `com.cognitect.aws/<service>`, e.g. `com.cognitect.aws/s3`. `api`, `endpoints`,

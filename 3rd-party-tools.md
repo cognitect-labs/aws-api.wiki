@@ -1,1 +1,1 @@
-https://min.io/
+[[minio]]
